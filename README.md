@@ -359,27 +359,6 @@ jupyter notebook
 jupyter lab
 ```
 
-## 📸 Screenshots
-
-### Exploratory Data Analysis
-![EDA Visualizations](https://via.placeholder.com/1200x400?text=EDA+Visualizations)
-*Data distribution and sample medical images*
-
-### Model Performance
-![Performance Metrics](https://via.placeholder.com/1200x400?text=Model+Performance+Metrics)
-*Accuracy, precision, recall, and F1-score comparisons*
-
-### ROC Curve Analysis
-![ROC Curves](https://via.placeholder.com/1200x400?text=ROC+Curve+Analysis)
-*Receiver Operating Characteristic curves for different models*
-
-### Confusion Matrices
-![Confusion Matrices](https://via.placeholder.com/1200x400?text=Confusion+Matrices)
-*True/False positive and negative distributions*
-
-### Feature Importance
-![Feature Importance](https://via.placeholder.com/1200x400?text=Feature+Importance+Analysis)
-*Key features driving model predictions*
 
 ## 🧪 Testing & Validation
 
